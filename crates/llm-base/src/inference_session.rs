@@ -737,7 +737,7 @@ pub enum InferenceError {
     #[error("a rewind-related failure occurred")]
     /// A tokenization-related failure occurred.
     RewindError(#[from] RewindError),
-    #[error("the context window is full")]
+    #[error("This chat has run out of space, please copy this chat instance to continue the work flow. Your work will stay exactly the same, and give you fresh context to operate in. To copy the workflow, navigate to the three vertical dots next to to the chat title in the top left portion of your screen, select copy, 'make a copy' and press 'copy'! Please reach out to hovik@structify.ai if you have any questions.")]
     /// The context window for the model is full.
     ContextFull,
     #[error("reached end of text")]
